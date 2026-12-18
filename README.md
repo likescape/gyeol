@@ -4,7 +4,7 @@
 
 강현준 · 김동하 · 유호재 · 최서진
 
-[최종보고서 v1.5 다운로드 (Word)](https://github.com/likescape/gyeol/raw/refs/heads/main/gyeol-final-v1.5.docx)
+[최종보고서 v1.3 다운로드 (Word)](https://github.com/likescape/gyeol/raw/refs/heads/main/gyeol-final-v1.3.docx)
 
 [산출물 형상관리대장 다운로드 (Excel)](https://github.com/likescape/gyeol/raw/refs/heads/main/gyeol-document-register.xlsx)
 
@@ -47,4 +47,4 @@
 
 ### 다음 학기 계획
 
-다음 학기에는 초대 수락·거절과 일정 충돌 시의 화면 흐름을 보완하고, 5월과 6월에 시험을 수행할 예정이다. 단계별 제출일과 검증 계획은 [최종보고서](./gyeol-final-v1.5.docx) 4장부터 6장에 정리했다.
+다음 학기에는 초대 수락·거절과 일정 충돌 시의 화면 흐름을 보완하고, 5월과 6월에 시험을 수행할 예정이다. 단계별 제출일과 검증 계획은 [최종보고서](./gyeol-final-v1.3.docx) 4장부터 6장에 정리했다.

@@ -4,10 +4,6 @@
 
 강현준 · 김동하 · 유호재 · 최서진
 
-[최종보고서 v1.3 다운로드 (Word)](https://raw.githubusercontent.com/likescape/gyeol/main/gyeol-final-v1.3.docx)
-
-[산출물 형상관리대장 다운로드 (Excel)](https://raw.githubusercontent.com/likescape/gyeol/main/gyeol-document-register.xlsx)
-
 결은 팀원들이 개인 일정의 제목을 공개하지 않고 함께 회의할 시간을 찾도록 돕는 서비스다. 회의가 끝나면 전체 녹취록의 근거 발언과 결정을 연결하고, 회의록과 팀 캘린더에서 같은 후속 할 일 목록을 관리하도록 설계했다.
 
 ## 설계 결과 · 60분 회의를 잡는 과정
